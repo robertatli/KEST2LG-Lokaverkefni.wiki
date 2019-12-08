@@ -36,13 +36,13 @@
 ![1_linux_verk_17](https://github.com/robertatli/KEST2LG-Lokaverkefni/blob/master/proof/1_linux_verk_17.PNG)
 ### shared folder usage
 ![1_linux_verk_18](https://github.com/robertatli/KEST2LG-Lokaverkefni/blob/master/proof/1_linux_verk_18.PNG)
-### ssh from server to client
-![1_linux_verk_19](https://github.com/robertatli/KEST2LG-Lokaverkefni/blob/master/proof/1_linux_verk_19.PNG)
 ### ssh from client to server
+![1_linux_verk_19](https://github.com/robertatli/KEST2LG-Lokaverkefni/blob/master/proof/1_linux_verk_19.PNG)
+### ssh from server to client
 ![1_linux_verk_20](https://github.com/robertatli/KEST2LG-Lokaverkefni/blob/master/proof/1_linux_verk_20.PNG)
 ### mySQL terminal
 ![1_linux_verk_21](https://github.com/robertatli/KEST2LG-Lokaverkefni/blob/master/proof/1_linux_verk_21.PNG)
-### mailman
+### mailman og postfix
 ![1_linux_verk_22](https://github.com/robertatli/KEST2LG-Lokaverkefni/blob/master/proof/1_linux_verk_22.PNG)
 ### pure-ftpd
 ![1_linux_verk_23](https://github.com/robertatli/KEST2LG-Lokaverkefni/blob/master/proof/1_linux_verk_23.PNG)
